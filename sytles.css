@@ -1,0 +1,57 @@
+:root{
+--bg: #fffdf8;
+--card: #ffffff;
+--muted: #6b6b6b;
+--accent: #ff7a59;
+--accent-2: #ffd166;
+--radius: 12px;
+--shadow: 0 8px 24px rgba(18,25,40,0.06);
+font-family: Inter, system-ui, -apple-system, "Segoe UI", Roboto, "Helvetica Neue", Arial;
+}
+*{box-sizing:border-box}
+body{margin:0;background:linear-gradient(180deg,var(--bg),#f7fbff);color:#111}
+
+
+.site-header{display:flex;justify-content:space-between;align-items:center;padding:24px 6vw}
+.brand{display:flex;gap:14px;align-items:center}
+.logo{width:56px;height:56px;border-radius:14px;background:linear-gradient(135deg,var(--accent),var(--accent-2));display:grid;place-items:center;color:white;font-weight:800}
+.brand-text h1{margin:0;font-size:18px}
+.brand-text .tag{margin:2px 0 0;color:var(--muted);font-size:13px}
+
+
+.main-nav a{margin-left:16px;color:var(--muted);text-decoration:none;font-weight:600}
+
+
+.hero{display:grid;grid-template-columns:1fr 360px;gap:20px;padding:0 6vw 26px}
+.lead{color:var(--muted);line-height:1.5}
+.btn{display:inline-block;padding:10px 16px;border-radius:10px;background:var(--accent);color:white;text-decoration:none;font-weight:700;margin-top:12px}
+
+
+.card{background:var(--card);padding:16px;border-radius:var(--radius);box-shadow:var(--shadow)}
+.tips ul{margin:8px 0 0 18px;color:var(--muted)}
+
+
+.hero-right .fruit-grid{display:grid;grid-template-columns:1fr;gap:10px;margin-top:10px}
+.fruit{display:flex;gap:10px;align-items:center}
+.emoji{font-size:26px}
+.info .meta{display:block;color:var(--muted);font-size:13px}
+
+
+.seasons{display:grid;grid-template-columns:repeat(2,1fr);gap:18px;padding:0 6vw 40px}
+.season h4{margin:0 0 8px}
+.season small{color:var(--muted);margin-left:8px}
+
+
+.site-footer{padding:20px 6vw;color:var(--muted);font-size:14px}
+
+
+@media (max-width:980px){
+.hero{grid-template-columns:1fr}
+.seasons{grid-template-columns:1fr}
+}
+
+
+@media (max-width:480px){
+.logo{width:48px;height:48px}
+.main-nav{display:none}
+}
